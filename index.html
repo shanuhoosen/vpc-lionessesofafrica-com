@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14110d">
+<title>Lionesses of Africa | The Pride of Africa's Women Entrepreneurs</title>
+<link rel="icon" href="https://www.google.com/s2/favicons?domain=lionessesofafrica.com&sz=64">
+<meta name="claude:search" content="Website redesign preview for Lionesses of Africa, a community for women entrepreneurs across Africa. Visitors read startup stories, find playbooks, podcasts and events, and join the community or become an impact partner. Black and gold editorial look with a photo hero.">
+<meta name="description" content="Lionesses of Africa is a social enterprise and community of 1.8 million women entrepreneurs across Africa: startup stories, playbooks, Lioness Radio, events and the Tech FoundHER Africa Challenge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { primary:{DEFAULT:'#cc9933',50:'#fbf6ec',100:'#f5e8cc',200:'#ebd199',300:'#e0b966',400:'#d6a74a',500:'#cc9933',600:'#a87c25',700:'#835f1c',800:'#5e4414',900:'#3a2a0c'}, ink:{DEFAULT:'#14110d',900:'#0c0a07',800:'#14110d',700:'#221d16',600:'#332c22'}, clay:'#b4532a', cream:'#faf7f1' },
+  fontFamily: { display: ['Playfair Display','system-ui','sans-serif'], sans: ['Inter','system-ui','sans-serif'] }
+} } }
+</script>
+<style>
+  body { font-family:'Inter',system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip; }
+  h1,h2,h3,h4,.font-display { font-family:'Playfair Display',system-ui,sans-serif; letter-spacing:-.015em; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(40px) } to { opacity:1; transform:none } }
+  .fade-up { animation:fadeUp .9s cubic-bezier(.22,1,.36,1) both }
+  .d1 { animation-delay:.1s } .d2 { animation-delay:.25s } .d3 { animation-delay:.4s } .d4 { animation-delay:.55s }
+  .reveal { opacity:0; transform:translateY(32px); transition:opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1) }
+  .reveal.in { opacity:1; transform:none }
+  .r2 { transition-delay:.1s } .r3 { transition-delay:.2s } .r4 { transition-delay:.3s }
+  .glass { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px) }
+  .hero-bg { background-size:cover; background-position:center; background-attachment:fixed }
+  @media (max-width:768px) { .hero-bg { background-attachment:scroll } }
+  .lift { transition:transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s }
+  .lift:hover { transform:translateY(-6px); box-shadow:0 24px 48px -20px rgba(0,0,0,.25) }
+  .lift:hover .ico { transform:scale(1.08) rotate(-3deg) }
+  .ico { transition:transform .35s }
+  .btn { transition:transform .2s, box-shadow .2s, background-color .2s }
+  .btn:hover { transform:translateY(-2px) }
+  #nav { transition:background-color .3s, padding .3s, box-shadow .3s }
+  #nav.scrolled { box-shadow:0 8px 30px -12px rgba(0,0,0,.35); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px) }
+  .nav-link { position:relative; font-weight:500; font-size:.95rem; opacity:.88 }
+  .nav-link:hover { opacity:1 }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; height:2px; width:0; background:currentColor; transition:width .3s }
+  .nav-link:hover::after { width:100% }
+  input,textarea,select { font-size:16px }
+  :focus-visible { outline:3px solid #cc9933; outline-offset:2px }
+  @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important } .reveal { opacity:1; transform:none } }
+
+  .hero-bg { background-image:url('./assets/g-success.jpg'); background-position:70% 30% }
+  .hero-ov { background:linear-gradient(90deg,rgba(12,10,7,.95) 0%,rgba(20,17,13,.82) 45%,rgba(20,17,13,.2) 100%) }
+  @media (max-width:768px){ .hero-ov { background:linear-gradient(180deg,rgba(12,10,7,.55) 0%,rgba(12,10,7,.92) 60%) } }
+  .rule { height:1px; background:linear-gradient(90deg,#cc9933,transparent) }
+
+
+  /* --- house rules --- */
+  .hero-bg,.parallax-band { background-attachment:scroll!important; background-size:cover; background-position:center; will-change:transform }
+  .hero-bg { top:-18%!important; bottom:-18%!important }
+  .parallax-band { top:-30%!important; bottom:-30%!important }
+  .hero-fade { height:110px; pointer-events:none; background:linear-gradient(to bottom,transparent,#faf7f1) }
+  .scroll-cue { width:26px; height:42px; border:2px solid rgba(255,255,255,.6); border-radius:14px; display:flex; justify-content:center; padding-top:7px }
+  .scroll-cue span { width:4px; height:8px; border-radius:2px; background:#fff; animation:cue 1.8s infinite }
+  @keyframes cue { 0%{transform:translateY(0);opacity:1} 80%{transform:translateY(14px);opacity:0} 100%{opacity:0} }
+  .section-badge { display:inline-flex; align-items:center; gap:.5rem; background:color-mix(in srgb,#cc9933 10%,#fff); color:color-mix(in srgb,#cc9933 75%,#000); border:1px solid color-mix(in srgb,#cc9933 28%,#fff); font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:.42rem 1rem; border-radius:50px }
+  .text-white .section-badge, .on-dark .section-badge { background:color-mix(in srgb,#e0b966 14%,transparent); color:#e0b966; border-color:color-mix(in srgb,#e0b966 35%,transparent) }
+  .accent-divider { width:48px; height:3px; border-radius:4px; margin-top:1.25rem; background:linear-gradient(90deg,#cc9933,#b4532a) }
+  .text-center .accent-divider { margin-inline:auto }
+  .btn-glow { box-shadow:0 4px 20px color-mix(in srgb,#cc9933 40%,transparent) }
+  #to-top { position:fixed; right:24px; bottom:148px; z-index:999; width:44px; height:44px; border-radius:50%; background:#14110d; color:#fff; display:grid; place-items:center; opacity:0; pointer-events:none; transform:translateY(12px); transition:opacity .3s, transform .3s; box-shadow:0 6px 20px rgba(0,0,0,.25) }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none }
+  #wa-float { position:fixed; left:20px; bottom:20px; width:56px; height:56px; border-radius:50%; background:#25D366; color:#fff; display:grid; place-items:center; font-size:28px; z-index:998; box-shadow:0 4px 20px rgba(37,211,102,.45); transition:transform .25s }
+  #wa-float:hover { transform:translateY(-3px) scale(1.04) }
+  #chatbot-btn { position:fixed; bottom:20px; right:20px; width:60px; height:60px; border-radius:50%; display:grid; place-items:center; background:#14110d; color:#fff; border:2px solid #cc9933; font-size:24px; z-index:1000; box-shadow:0 4px 18px rgba(0,0,0,.3); transition:transform .3s }
+  #chatbot-btn:hover { transform:scale(1.08) }
+  #chatbot-label { position:fixed; bottom:90px; right:20px; background:#cc9933; color:#14110d; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,.25) }
+  #chatbot-window { position:fixed; bottom:94px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(500px,calc(100dvh - 130px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,.2); z-index:1001; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; color:#334155; font-size:14px }
+  #chatbot-window.open { display:flex }
+  #chat-header { background:#14110d; color:#fff; padding:14px 16px; display:flex; justify-content:space-between; align-items:center }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px }
+  .chat-msg { max-width:85%; padding:10px 14px; border-radius:14px; margin-bottom:8px; line-height:1.5 }
+  .chat-bot { background:#f1f5f9; border-bottom-left-radius:4px }
+  .chat-user { background:#cc9933; color:#14110d; margin-left:auto; border-bottom-right-radius:4px }
+  .chat-bot a { color:#835f1c; text-decoration:underline }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 12px; display:flex; flex-wrap:wrap; gap:6px }
+  .chat-chip { padding:6px 11px; border:1px solid #e2e8f0; border-radius:20px; font-size:12px; background:#fff }
+  .chat-chip:hover { background:#cc9933; color:#14110d; border-color:#cc9933 }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0 }
+  #chat-input { flex:1; border:0; padding:12px 14px; outline:none; color:#0f172a }
+  #chat-send { background:#cc9933; color:#14110d; padding:0 18px }
+  body.chat-open #to-top, body.chat-open #chatbot-label { visibility:hidden }
+  .on-brand { color:#14110d!important }
+  .hp { position:absolute!important; left:-9999px!important; width:1px; height:1px; overflow:hidden }
+
+  .dash-flow, .flow-dash { animation:dashmove 1.4s linear infinite }
+  .flow-dash { stroke-dasharray:6 8 }
+  @keyframes dashmove { to { stroke-dashoffset:-14 } }
+  .spin-slow { animation:spin 80s linear infinite } @keyframes spin { to { transform:rotate(360deg) } }
+  .pulse-ring { animation:pring 2.8s infinite }
+  @keyframes pring { 0%{box-shadow:0 0 0 0 rgba(255,255,255,.35)} 70%{box-shadow:0 0 0 18px rgba(255,255,255,0)} 100%{box-shadow:0 0 0 0 rgba(255,255,255,0)} }
+  .hex { clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%) }
+  @media (min-width:768px) { .flow-grid { grid-template-columns:var(--cols) } }
+  .flow-grid > div { color:inherit }
+</style>
+</head>
+<body class="bg-cream text-ink-800">
+
+<header id="nav" class="fixed inset-x-0 top-0 z-50 py-5 text-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-6">
+    <a href="#top" class="flex items-center gap-3 shrink-0" aria-label="Lionesses of Africa home"><svg viewBox="0 0 40 40" class="w-10 h-10" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#cc9933"/><path d="M12 27c2-7 5-12 8-14 3 2 6 7 8 14-3-2-5-3-8-3s-5 1-8 3z" fill="#14110d"/></svg><span class="leading-tight"><span class="block font-display font-bold text-lg">Lionesses of Africa</span><span class="block text-[11px] text-primary-300">The pride of Africa's women entrepreneurs</span></span></a>
+    <nav class="hidden lg:flex items-center gap-8"><a href="#about" class="nav-link">About</a><a href="#stories" class="nav-link">Stories</a><a href="#knowledge" class="nav-link">Knowledge</a><a href="#events" class="nav-link">Events</a><a href="#partners" class="nav-link">Partners</a><a href="#contact" class="nav-link">Contact</a></nav>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="btn hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm bg-primary-500 hover:bg-primary-400 text-ink-900">Join the pride</a>
+      <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-full grid place-items-center glass" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="lg:hidden hidden px-6 pb-6 pt-2 bg-ink-900/95 text-white"><a href="#about" class="block py-3 text-lg border-b border-white/10">About</a><a href="#stories" class="block py-3 text-lg border-b border-white/10">Stories</a><a href="#knowledge" class="block py-3 text-lg border-b border-white/10">Knowledge</a><a href="#events" class="block py-3 text-lg border-b border-white/10">Events</a><a href="#partners" class="block py-3 text-lg border-b border-white/10">Partners</a><a href="#contact" class="block py-3 text-lg border-b border-white/10">Contact</a>
+    <a href="#contact" class="mt-5 inline-flex px-6 py-3 rounded-full font-semibold bg-primary-500 hover:bg-primary-400 text-ink-900">Join the pride</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="relative min-h-[100svh] flex items-end lg:items-center overflow-hidden bg-ink-900 text-white">
+  <div class="absolute inset-x-0 hero-bg" data-parallax></div><div class="absolute inset-0 hero-ov"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-40 pb-16 lg:pb-24 w-full">
+    <p class="fade-up d1 text-primary-300 font-medium">Celebrating 12 years of the pride</p>
+    <h1 class="fade-up d2 mt-5 font-display text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.03] max-w-3xl">The pride of Africa's women entrepreneurs</h1>
+    <p class="fade-up d3 mt-7 text-lg sm:text-xl text-white/80 max-w-xl leading-relaxed">A social impact organisation backing the startup dreams of women across the continent, with stories, knowledge, events and a community that has your back.</p>
+    <div class="fade-up d4 mt-10 flex flex-wrap gap-4">
+      <a href="#join" class="btn px-7 py-4 rounded-full bg-primary-500 hover:bg-primary-400 text-ink-900 font-semibold">Join the community</a>
+      <a href="#stories" class="btn px-7 py-4 rounded-full glass font-semibold">Read startup stories</a>
+    </div>
+    <div class="fade-up d4 mt-14 flex items-center gap-5"><span class="font-display text-5xl lg:text-6xl text-primary-400"><span data-count="1.8">0</span>m</span><span class="text-white/75 max-w-[14rem] leading-snug">women entrepreneurs across Africa in our community</span></div>
+  </div>
+<div class="hero-fade absolute bottom-0 inset-x-0"></div><a href="#about" class="absolute bottom-7 left-1/2 -translate-x-1/2 z-10 hidden sm:block" aria-label="Scroll down"><span class="scroll-cue"><span></span></span></a>
+</section>
+
+<section id="about" class="py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[1fr_1.1fr] gap-14 items-center">
+    <div class="reveal">
+      <div class="section-badge"><i class="fa-solid fa-crown text-[11px]"></i>Who we are</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-semibold leading-tight">A home for women building Africa's businesses</h2><div class="accent-divider"></div>
+      <div class="rule mt-8 w-40"></div>
+      <p class="mt-8 text-lg text-ink-800/75 leading-relaxed">Lionesses of Africa is a fast-growing social enterprise focused on women's entrepreneurship across the continent. We share the journeys of women founders, connect them with knowledge and partners, and build the stage they deserve, from Johannesburg to The Hague.</p>
+      <p class="mt-5 text-lg text-ink-800/75 leading-relaxed">Founded and led by <strong class="text-ink-800">Melanie Hawken</strong>, founder and CEO.</p>
+    </div>
+    <div class="reveal r2 grid grid-cols-2 gap-4">
+      <img src="./assets/k-diversity.jpg" alt="Three businesspeople smiling together" class="rounded-3xl w-full aspect-[3/4] object-cover">
+      <img src="./assets/g-colleagues.jpg" alt="Women and men collaborating at a laptop" class="rounded-3xl w-full aspect-[3/4] object-cover mt-12">
+    </div>
+  </div>
+</section>
+
+
+<section id="pride" class="relative py-24 lg:py-32 bg-ink-900 text-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal order-2 lg:order-1"><div class="relative w-full max-w-[520px] mx-auto aspect-square graphic">
+  <svg viewBox="0 0 100 100" class="absolute inset-0 w-full h-full " aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,.35)" stroke-width=".35"/>
+    <g stroke="rgba(255,255,255,.35)" stroke-width=".45" stroke-dasharray="1.6 1.6" class="dash-flow"><line x1="50" y1="50" x2="50.00" y2="12.00"/><line x1="50" y1="50" x2="82.91" y2="31.00"/><line x1="50" y1="50" x2="82.91" y2="69.00"/><line x1="50" y1="50" x2="50.00" y2="88.00"/><line x1="50" y1="50" x2="17.09" y2="69.00"/><line x1="50" y1="50" x2="17.09" y2="31.00"/></g></svg>
+  <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[34%] aspect-square rounded-full bg-primary-500 grid place-items-center text-center p-3 shadow-2xl pulse-ring"><span class="font-display text-ink-900 leading-tight"><span class="block text-[clamp(18px,5vw,34px)] font-semibold">1.8m</span><span class="block text-[clamp(9px,2.2vw,12px)] font-sans font-semibold">women entrepreneurs</span></span></div>
+  <div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center text-center w-[28%]" style="left:50.00%;top:12.00%"><span class="rounded-full w-[clamp(44px,11vw,64px)] h-[clamp(44px,11vw,64px)] grid place-items-center border bg-white/10 border-white/25 text-white text-[clamp(16px,3.4vw,22px)]"><i class="fa-solid fa-feather-pointed text-primary-500"></i></span><span class="mt-1.5 text-[clamp(10px,2.6vw,13px)] font-semibold leading-tight text-white/85">Startup stories</span></div><div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center text-center w-[28%]" style="left:82.91%;top:31.00%"><span class="rounded-full w-[clamp(44px,11vw,64px)] h-[clamp(44px,11vw,64px)] grid place-items-center border bg-white/10 border-white/25 text-white text-[clamp(16px,3.4vw,22px)]"><i class="fa-solid fa-book-open text-primary-500"></i></span><span class="mt-1.5 text-[clamp(10px,2.6vw,13px)] font-semibold leading-tight text-white/85">Playbooks</span></div><div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center text-center w-[28%]" style="left:82.91%;top:69.00%"><span class="rounded-full w-[clamp(44px,11vw,64px)] h-[clamp(44px,11vw,64px)] grid place-items-center border bg-white/10 border-white/25 text-white text-[clamp(16px,3.4vw,22px)]"><i class="fa-solid fa-podcast text-primary-500"></i></span><span class="mt-1.5 text-[clamp(10px,2.6vw,13px)] font-semibold leading-tight text-white/85">Lioness Radio</span></div><div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center text-center w-[28%]" style="left:50.00%;top:88.00%"><span class="rounded-full w-[clamp(44px,11vw,64px)] h-[clamp(44px,11vw,64px)] grid place-items-center border bg-white/10 border-white/25 text-white text-[clamp(16px,3.4vw,22px)]"><i class="fa-solid fa-microphone-lines text-primary-500"></i></span><span class="mt-1.5 text-[clamp(10px,2.6vw,13px)] font-semibold leading-tight text-white/85">Events</span></div><div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center text-center w-[28%]" style="left:17.09%;top:69.00%"><span class="rounded-full w-[clamp(44px,11vw,64px)] h-[clamp(44px,11vw,64px)] grid place-items-center border bg-white/10 border-white/25 text-white text-[clamp(16px,3.4vw,22px)]"><i class="fa-solid fa-handshake-angle text-primary-500"></i></span><span class="mt-1.5 text-[clamp(10px,2.6vw,13px)] font-semibold leading-tight text-white/85">Impact partners</span></div><div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center text-center w-[28%]" style="left:17.09%;top:31.00%"><span class="rounded-full w-[clamp(44px,11vw,64px)] h-[clamp(44px,11vw,64px)] grid place-items-center border bg-white/10 border-white/25 text-white text-[clamp(16px,3.4vw,22px)]"><i class="fa-solid fa-people-group text-primary-500"></i></span><span class="mt-1.5 text-[clamp(10px,2.6vw,13px)] font-semibold leading-tight text-white/85">Community</span></div>
+</div></div>
+    <div class="reveal r2 order-1 lg:order-2"><div class="section-badge"><i class="fa-solid fa-circle-nodes text-[11px]"></i>The pride</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-semibold leading-tight">Everything a woman founder needs, in one pride</h2><div class="accent-divider"></div>
+      <p class="mt-6 text-lg text-white/75 leading-relaxed">Stories to inspire, knowledge to build with, a stage to be seen on and partners who back the work. All connected through a community of 1.8 million women across Africa.</p></div>
+  </div>
+</section>
+<section id="stories" class="py-24 lg:py-32 bg-ink-800 text-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="reveal flex flex-wrap items-end justify-between gap-6"><div><div class="section-badge"><i class="fa-solid fa-crown text-[11px]"></i>Startup stories</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-semibold">Her journey, in her words</h2><div class="accent-divider"></div></div>
+      <a href="https://www.lionessesofafrica.com" class="btn px-6 py-3 rounded-full border border-white/25 hover:bg-white/10 font-semibold">All stories</a></div>
+    <div class="mt-14 grid lg:grid-cols-3 gap-6">
+      <article class="reveal lift lg:col-span-2 relative rounded-3xl overflow-hidden min-h-[24rem] flex items-end">
+        <img src="./assets/gateway-woman-wide.jpg" alt="" class="absolute inset-0 w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent"></div>
+        <div class="relative p-8 lg:p-10"><span class="text-xs font-semibold bg-primary-500 text-ink-900 rounded-full px-3 py-1">Cover story</span><h3 class="mt-4 font-display text-3xl font-semibold max-w-lg">Every month, a new founder takes the cover and tells the story behind the business.</h3></div>
+      </article>
+      <article class="reveal r2 lift rounded-3xl bg-ink-700 p-8 flex flex-col">
+        <i class="fa-solid fa-podcast text-3xl text-primary-400"></i>
+        <h3 class="mt-6 font-display text-2xl font-semibold">Business Funding Journeys</h3>
+        <p class="mt-3 text-white/70 flex-1">A Lioness Radio series on how women founders raise capital, with guests including Melissa Basque-Roux, Coordinator at AFAWA.</p>
+        <a href="https://soundcloud.com/lionesses-of-africa" class="mt-6 inline-flex items-center gap-2 text-primary-300 font-semibold">Listen on SoundCloud <i class="fa-solid fa-arrow-right text-sm"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="py-20 bg-ink-800 text-white"><div class="max-w-6xl mx-auto px-5 lg:px-8"><div class="grid grid-cols-2 lg:grid-cols-4 gap-8"><div class="reveal r1 text-center"><div class="relative w-36 h-36 sm:w-40 sm:h-40 mx-auto"><svg viewBox="0 0 100 100" class="w-full h-full -rotate-90"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="8"/><circle class="ring-val" cx="50" cy="50" r="45" fill="none" stroke="url(#ringgrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283"/></svg><div class="absolute inset-0 grid place-items-center"><span class="font-display text-3xl sm:text-4xl font-bold text-white">1.8m</span></div></div><p class="mt-4 font-semibold text-white/70">women entrepreneurs</p></div><div class="reveal r2 text-center"><div class="relative w-36 h-36 sm:w-40 sm:h-40 mx-auto"><svg viewBox="0 0 100 100" class="w-full h-full -rotate-90"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="8"/><circle class="ring-val" cx="50" cy="50" r="45" fill="none" stroke="url(#ringgrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283"/></svg><div class="absolute inset-0 grid place-items-center"><span class="font-display text-3xl sm:text-4xl font-bold text-white">12</span></div></div><p class="mt-4 font-semibold text-white/70">years of the pride</p></div><div class="reveal r3 text-center"><div class="relative w-36 h-36 sm:w-40 sm:h-40 mx-auto"><svg viewBox="0 0 100 100" class="w-full h-full -rotate-90"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="8"/><circle class="ring-val" cx="50" cy="50" r="45" fill="none" stroke="url(#ringgrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283"/></svg><div class="absolute inset-0 grid place-items-center"><span class="font-display text-3xl sm:text-4xl font-bold text-white">$100k+</span></div></div><p class="mt-4 font-semibold text-white/70">Tech FoundHER prizes</p></div><div class="reveal r4 text-center"><div class="relative w-36 h-36 sm:w-40 sm:h-40 mx-auto"><svg viewBox="0 0 100 100" class="w-full h-full -rotate-90"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="8"/><circle class="ring-val" cx="50" cy="50" r="45" fill="none" stroke="url(#ringgrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283"/></svg><div class="absolute inset-0 grid place-items-center"><span class="font-display text-3xl sm:text-4xl font-bold text-white">4th</span></div></div><p class="mt-4 font-semibold text-white/70">Start-Up Night Africa</p></div></div></div></section>
+<section id="knowledge" class="py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="reveal max-w-2xl"><div class="section-badge"><i class="fa-solid fa-crown text-[11px]"></i>Knowledge hub</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-semibold leading-tight">Learn from women who've done it</h2><div class="accent-divider"></div></div>
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="reveal r1 lift bg-white rounded-3xl p-8 border border-ink-800/10"><div class="ico w-14 h-14 rounded-full bg-primary-100 text-primary-700 grid place-items-center text-xl"><i class="fa-solid fa-book-open"></i></div><h3 class="mt-6 font-display text-2xl font-semibold">Playbooks</h3><p class="mt-3 text-ink-800/70">Practical guides written for women building businesses on the continent.</p></div><div class="reveal r2 lift bg-white rounded-3xl p-8 border border-ink-800/10"><div class="ico w-14 h-14 rounded-full bg-primary-100 text-primary-700 grid place-items-center text-xl"><i class="fa-solid fa-podcast"></i></div><h3 class="mt-6 font-display text-2xl font-semibold">Lioness Radio</h3><p class="mt-3 text-ink-800/70">Podcasts including Business Funding Journeys, in founders' own voices.</p></div><div class="reveal r3 lift bg-white rounded-3xl p-8 border border-ink-800/10"><div class="ico w-14 h-14 rounded-full bg-primary-100 text-primary-700 grid place-items-center text-xl"><i class="fa-solid fa-newspaper"></i></div><h3 class="mt-6 font-display text-2xl font-semibold">Cover stories</h3><p class="mt-3 text-ink-800/70">In-depth features on the women shaping Africa's entrepreneurial landscape.</p></div><div class="reveal r4 lift bg-white rounded-3xl p-8 border border-ink-800/10"><div class="ico w-14 h-14 rounded-full bg-primary-100 text-primary-700 grid place-items-center text-xl"><i class="fa-solid fa-envelope-open-text"></i></div><h3 class="mt-6 font-display text-2xl font-semibold">Free newsletter</h3><p class="mt-3 text-ink-800/70">The latest stories, opportunities and events, straight to your inbox.</p></div>
+    </div>
+    <p class="reveal mt-8 text-ink-800/60">Também em Português: stories and resources for Lusophone founders.</p>
+  </div>
+</section>
+
+<section class="relative py-28 lg:py-40 overflow-hidden text-white bg-slate-900">
+  <div class="parallax-band absolute inset-0" style="background-image:url('./assets/k-diversity.jpg')"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(90deg,rgba(8,10,14,.88),rgba(8,10,14,.55))"></div>
+  <div class="relative max-w-4xl mx-auto px-5 lg:px-8 text-center reveal">
+    <p class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">The pride of Africa's women entrepreneurs</p>
+    <p class="mt-5 text-lg text-white/80 max-w-2xl mx-auto">Celebrating 12 years of backing women who build.</p><a href="#join" class="btn btn-glow mt-8 inline-flex px-8 py-4 rounded-full bg-primary-500 hover:bg-primary-400 on-brand font-semibold">Join the community</a>
+  </div>
+</section>
+<section id="events" class="py-24 lg:py-32 bg-primary-500 text-ink-900">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[1fr_1.6fr] gap-14">
+    <div class="reveal"><div class="section-badge"><i class="fa-solid fa-crown text-[11px]"></i>Events & challenges</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-semibold leading-tight">On stage, around the world</h2><div class="accent-divider"></div><p class="mt-6 text-lg text-ink-900/80">From pitch nights in Europe to masterclasses at home, we put African women founders in front of the people who can help them grow.</p></div>
+    <ol class="divide-y divide-ink-900/20 border-y border-ink-900/20">
+      <li class="reveal r1 py-7 grid sm:grid-cols-[14rem_1fr] gap-2 sm:gap-8"><h3 class="font-display text-2xl font-semibold">Tech FoundHER Africa Challenge</h3><p class="text-ink-900/80 text-lg">Five winners shared over $100,000 in support for women-led tech startups.</p></li><li class="reveal r2 py-7 grid sm:grid-cols-[14rem_1fr] gap-2 sm:gap-8"><h3 class="font-display text-2xl font-semibold">Start-Up Night Africa Series</h3><p class="text-ink-900/80 text-lg">Founders pitching to international audiences. The 4th edition takes place in The Hague in 2026.</p></li><li class="reveal r3 py-7 grid sm:grid-cols-[14rem_1fr] gap-2 sm:gap-8"><h3 class="font-display text-2xl font-semibold">Lioness Lean In Series</h3><p class="text-ink-900/80 text-lg">Conversations and masterclasses, with a Young Lioness Lean In track for the next generation.</p></li><li class="reveal r1 py-7 grid sm:grid-cols-[14rem_1fr] gap-2 sm:gap-8"><h3 class="font-display text-2xl font-semibold">Annual Conference</h3><p class="text-ink-900/80 text-lg">The Lionesses of Africa Annual Conference, plus a conference hosted at Harvard University.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="process" class="py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl"><div class="section-badge"><i class="fa-solid fa-route text-[11px]"></i>How it works</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Your journey with the pride</h2><div class="accent-divider"></div></div>
+    <ol class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"><li class="reveal r1 relative rounded-3xl bg-white border border-slate-200 p-7 lift"><span class="ico w-14 h-14 rounded-2xl bg-primary-500 on-brand grid place-items-center text-xl"><i class="fa-solid fa-user-plus"></i></span><span class="absolute top-6 right-7 font-display text-5xl font-bold text-slate-100">1</span><h3 class="mt-6 font-display text-xl font-bold text-slate-900">Join</h3><p class="mt-2 text-slate-600">Become part of the community, free.</p></li><li class="reveal r2 relative rounded-3xl bg-white border border-slate-200 p-7 lift"><span class="ico w-14 h-14 rounded-2xl bg-primary-500 on-brand grid place-items-center text-xl"><i class="fa-solid fa-book-open-reader"></i></span><span class="absolute top-6 right-7 font-display text-5xl font-bold text-slate-100">2</span><h3 class="mt-6 font-display text-xl font-bold text-slate-900">Learn</h3><p class="mt-2 text-slate-600">Playbooks, podcasts and founder stories.</p></li><li class="reveal r3 relative rounded-3xl bg-white border border-slate-200 p-7 lift"><span class="ico w-14 h-14 rounded-2xl bg-primary-500 on-brand grid place-items-center text-xl"><i class="fa-solid fa-people-arrows"></i></span><span class="absolute top-6 right-7 font-display text-5xl font-bold text-slate-100">3</span><h3 class="mt-6 font-display text-xl font-bold text-slate-900">Connect</h3><p class="mt-2 text-slate-600">Meet founders, mentors and partners.</p></li><li class="reveal r4 relative rounded-3xl bg-white border border-slate-200 p-7 lift"><span class="ico w-14 h-14 rounded-2xl bg-primary-500 on-brand grid place-items-center text-xl"><i class="fa-solid fa-arrow-trend-up"></i></span><span class="absolute top-6 right-7 font-display text-5xl font-bold text-slate-100">4</span><h3 class="mt-6 font-display text-xl font-bold text-slate-900">Grow</h3><p class="mt-2 text-slate-600">Pitch, get featured and scale your business.</p></li></ol>
+  </div>
+</section>
+<section id="partners" class="py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-6">
+    <div class="reveal lift rounded-3xl bg-ink-800 text-white p-10 lg:p-12">
+      <i class="fa-solid fa-handshake-angle text-4xl text-primary-400"></i>
+      <h3 class="mt-6 font-display text-3xl font-semibold">Become an impact partner</h3>
+      <p class="mt-4 text-white/75 text-lg">Reach a continent-wide community of women entrepreneurs and help fund the programmes that grow their businesses.</p>
+      <a href="#contact" class="btn mt-8 inline-flex px-7 py-4 rounded-full bg-primary-500 hover:bg-primary-400 text-ink-900 font-semibold">Talk to us about partnering</a>
+    </div>
+    <div id="join" class="reveal r2 lift rounded-3xl bg-white border border-ink-800/10 p-10 lg:p-12">
+      <i class="fa-solid fa-crown text-4xl text-primary-600"></i>
+      <h3 class="mt-6 font-display text-3xl font-semibold">Join the community</h3>
+      <p class="mt-4 text-ink-800/75 text-lg">Membership connects you with founders across Africa. You can also nominate a woman for the 100 Lionesses list.</p>
+      <div class="mt-8 flex flex-wrap gap-3"><a href="https://lionessesofafrica.ning.com" class="btn px-7 py-4 rounded-full bg-ink-800 hover:bg-ink-700 text-white font-semibold">Join now</a><a href="#contact" class="btn px-7 py-4 rounded-full border border-ink-800/20 hover:bg-ink-800/5 font-semibold">Nominate a Lioness</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="py-24 lg:py-32 bg-slate-50">
+  <div class="max-w-3xl mx-auto px-5 lg:px-8 text-center">
+    <div class="section-badge"><i class="fa-solid fa-circle-question text-[11px]"></i>FAQ</div>
+      <h2 class="mt-3 font-display text-4xl lg:text-5xl font-bold text-slate-900">Frequently asked questions</h2><div class="accent-divider"></div>
+  </div>
+  <div class="max-w-3xl mx-auto px-5 lg:px-8 mt-12 space-y-3"><details class="reveal faq group rounded-2xl bg-white border border-slate-200 px-6 py-5"><summary class="flex justify-between items-center gap-4 cursor-pointer font-display text-lg font-semibold text-slate-900">Who can join Lionesses of Africa?<i class="fa-solid fa-chevron-down text-primary-600 transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-3 text-slate-600 leading-relaxed">Our community is built for women entrepreneurs across Africa, at every stage, from idea to scaling business.</p></details><details class="reveal faq group rounded-2xl bg-white border border-slate-200 px-6 py-5"><summary class="flex justify-between items-center gap-4 cursor-pointer font-display text-lg font-semibold text-slate-900">How do I share my startup story?<i class="fa-solid fa-chevron-down text-primary-600 transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-3 text-slate-600 leading-relaxed">Get in touch through our contact form. Startup stories and cover stories feature women founders from across the continent.</p></details><details class="reveal faq group rounded-2xl bg-white border border-slate-200 px-6 py-5"><summary class="flex justify-between items-center gap-4 cursor-pointer font-display text-lg font-semibold text-slate-900">What is the Tech FoundHER Africa Challenge?<i class="fa-solid fa-chevron-down text-primary-600 transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-3 text-slate-600 leading-relaxed">A challenge backing women-led tech startups. In its latest edition, five winners shared over $100,000.</p></details><details class="reveal faq group rounded-2xl bg-white border border-slate-200 px-6 py-5"><summary class="flex justify-between items-center gap-4 cursor-pointer font-display text-lg font-semibold text-slate-900">How can my organisation partner with you?<i class="fa-solid fa-chevron-down text-primary-600 transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-3 text-slate-600 leading-relaxed">Through our Impact Partner programme. Call (212) 634-4540 or use the contact form and we'll set up a conversation.</p></details><details class="reveal faq group rounded-2xl bg-white border border-slate-200 px-6 py-5"><summary class="flex justify-between items-center gap-4 cursor-pointer font-display text-lg font-semibold text-slate-900">Is the content available in Portuguese?<i class="fa-solid fa-chevron-down text-primary-600 transition-transform duration-300 group-open:rotate-180"></i></summary><p class="mt-3 text-slate-600 leading-relaxed">Yes. We publish stories and resources in Portuguese for Lusophone founders.</p></details></div>
+</section><section id="booking" class="relative py-20 overflow-hidden bg-primary-500 on-brand">
+  <div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-white/10"></div><div class="absolute -left-10 -bottom-24 w-72 h-72 rounded-full bg-black/10"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[1fr_auto] gap-8 items-center reveal">
+    <div><h2 class="font-display text-3xl lg:text-4xl font-bold">Partner with the pride</h2><div class="accent-divider"></div><p class="mt-3 opacity-85 text-lg max-w-xl">Impact partnerships, press, speaking and story submissions. We'd love to hear from you.</p></div>
+    <div class="flex flex-wrap gap-3"><a href="tel:+12126344540" class="btn inline-flex items-center gap-3 px-7 py-4 rounded-full bg-white text-slate-900 font-semibold shadow-lg"><i class="fa-solid fa-phone text-primary-600"></i>(212) 634-4540</a><a href="https://www.lionessesofafrica.com/contact" class="btn inline-flex items-center gap-3 px-7 py-4 rounded-full bg-white text-slate-900 font-semibold shadow-lg"><i class="fa-solid fa-arrow-up-right-from-square text-primary-600"></i>Contact form</a></div>
+  </div>
+</section>
+<section id="contact" class="py-24 lg:py-32 bg-ink-900 text-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14">
+    <div class="reveal"><h2 class="font-display text-4xl lg:text-5xl font-semibold leading-tight">Get in touch</h2><div class="accent-divider"></div>
+      <p class="mt-5 text-lg text-white/75 max-w-md">Partnerships, press, stories or speaking requests. We'd love to hear from you.</p>
+      <ul class="mt-10 space-y-5">
+        <li class="flex gap-4"><span class="w-12 h-12 shrink-0 rounded-full bg-primary-500 text-ink-900 grid place-items-center"><i class="fa-solid fa-phone"></i></span><div><p class="text-white/60 text-sm">Phone</p><a href="tel:+12126344540" class="text-lg hover:text-primary-300">(212) 634-4540</a></div></li>
+        <li class="flex gap-4"><span class="w-12 h-12 shrink-0 rounded-full bg-primary-500 text-ink-900 grid place-items-center"><i class="fa-solid fa-location-dot"></i></span><div><p class="text-white/60 text-sm">Address</p><p class="text-lg">276 5th Avenue, New York, NY 10001</p></div></li>
+      </ul></div>
+    <div class="reveal r2 glass rounded-3xl p-8 sm:p-10 flex flex-col justify-center">
+      <i class="fa-solid fa-paper-plane text-4xl text-primary-400"></i>
+      <h3 class="mt-6 font-display text-3xl font-semibold">Send us a message</h3>
+      <p class="mt-3 text-white/70 text-lg">Use our contact form and the right person on the team will get back to you.</p>
+      <a href="https://www.lionessesofafrica.com/contact" class="btn mt-8 self-start px-7 py-4 rounded-full bg-primary-500 hover:bg-primary-400 text-ink-900 font-semibold">Open the contact form <i class="fa-solid fa-arrow-right ml-2"></i></a></div>
+  </div>
+</section>
+
+</main>
+
+<section class="bg-white"><iframe title="Map: 276 5th Avenue, New York, NY 10001" src="https://www.google.com/maps?q=276%205th%20Avenue%2C%20New%20York%2C%20NY%2010001&output=embed" class="block w-full h-80 border-0 grayscale-[30%]" loading="lazy"></iframe></section>
+<footer class="bg-ink-900 text-white/65 py-14">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2"><p class="font-display font-bold text-white text-2xl">Lionesses of Africa</p><p class="mt-3 max-w-sm">A social enterprise and community championing women entrepreneurs across the continent. Public Benefit Corporation.</p></div>
+    <div><p class="text-white font-semibold mb-3">Explore</p><ul class="space-y-2"><li><a href="#stories" class="hover:text-white">Startup stories</a></li><li><a href="#knowledge" class="hover:text-white">Playbooks & podcasts</a></li><li><a href="#events" class="hover:text-white">Events</a></li><li><a href="#partners" class="hover:text-white">Impact partners</a></li></ul></div>
+    <div><p class="text-white font-semibold mb-3">Listen & connect</p><ul class="space-y-2"><li><a href="https://soundcloud.com/lionesses-of-africa" class="hover:text-white"><i class="fa-brands fa-soundcloud mr-2"></i>Lioness Radio</a></li><li><a href="https://lionessesofafrica.ning.com" class="hover:text-white"><i class="fa-solid fa-people-group mr-2"></i>Community</a></li><li><a href="tel:+12126344540" class="hover:text-white"><i class="fa-solid fa-phone mr-2"></i>(212) 634-4540</a></li></ul></div>
+  </div>
+  <p class="max-w-7xl mx-auto px-5 lg:px-8 mt-12 pt-6 border-t border-white/10 text-sm">© 2026 Lionesses of Africa. All rights reserved. <span class="opacity-70">· Website by <a href="https://vantagepc.co.za" class="underline hover:opacity-100">Vantage Point Consulting</a></span></p>
+</footer>
+
+<script>
+window.__t0 = Date.now();
+{
+  const nav = document.getElementById('nav');
+  const solid = ['bg-ink-900/95'];
+  const onScroll = () => { const s = window.scrollY > 40; nav.classList.toggle('scrolled', s); nav.classList.toggle('py-5', !s); nav.classList.toggle('py-3', s); solid.forEach(k => nav.classList.toggle(k, s)); };
+  addEventListener('scroll', onScroll, { passive:true }); onScroll();
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); solid.forEach(k => nav.classList.add(k)); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold:.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, dec = (el.dataset.count.split('.')[1] || '').length;
+    const run = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; run.disconnect(); const t0 = performance.now();
+      const step = t => { const p = Math.min(1, (t - t0) / 1600); el.textContent = (end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US', { minimumFractionDigits:dec, maximumFractionDigits:dec }); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); }); run.observe(el); });
+  const form = document.getElementById('contactForm');
+  if (form) form.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(form), to = form.dataset.to;
+    if (f.get('website') || Date.now() - window.__t0 < 3000) return;  // honeypot + time check
+    const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone') || ''}\n\n${f.get('message')}`;
+    const href = `mailto:${to}?subject=${encodeURIComponent('Website enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
+    const note = document.getElementById('formNote');
+    note.innerHTML = `Thanks, ${String(f.get('name')).replace(/[<>&"]/g,'')}. Your email app should open with the message ready to send. If it doesn't, write to <a class="underline" href="${href}">${to}</a>.`;
+    note.classList.remove('hidden');
+    try { location.href = href; } catch (_) {}
+  });
+}
+</script>
+
+<svg width="0" height="0" class="absolute" aria-hidden="true"><defs><linearGradient id="ringgrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#e0b966"/><stop offset="1" stop-color="#cc9933"/></linearGradient></defs></svg>
+<script>{ const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.style.transition = 'stroke-dashoffset 1.8s cubic-bezier(.22,1,.36,1)'; e.target.style.strokeDashoffset = 0; ro.unobserve(e.target); } }), { threshold:.4 }); document.querySelectorAll('.ring-val').forEach(r => ro.observe(r)); }</script>
+
+
+<button id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div id="chatbot-label" role="button" tabindex="0">Chat to us</div>
+<button id="chatbot-btn" aria-label="Chat with Lionesses of Africa"><i class="fa-solid fa-comment-dots" id="chat-ico"></i></button>
+<div id="chatbot-window" role="dialog" aria-label="Chat">
+  <div id="chat-header"><div><p class="font-semibold"><span class="inline-block w-2 h-2 rounded-full bg-green-400 mr-2"></span>Lionesses of Africa</p><p class="text-xs opacity-80">Instant answers about our services</p></div><button id="chat-close" aria-label="Close chat" class="w-9 h-9 grid place-items-center"><i class="fa-solid fa-xmark"></i></button></div>
+  <div id="chat-messages"><div class="chat-msg chat-bot">Welcome to Lionesses of Africa! Ask me about startup stories, Lioness Radio, events, partnering or joining the community.</div></div>
+  <div id="chat-quick"><button class="chat-chip" data-q="How do I join the community?">Join</button><button class="chat-chip" data-q="What events do you run?">Events</button><button class="chat-chip" data-q="How can we partner?">Partner</button><button class="chat-chip" data-q="Do you have a podcast?">Podcast</button></div>
+  <div id="chat-input-row"><input id="chat-input" type="text" placeholder="Type your question..." aria-label="Your question"><button id="chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></div>
+</div>
+<script>
+{
+  // Parallax that also moves on phones (background-attachment:fixed does nothing on iOS/Android).
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hero = document.querySelector('.hero-bg'), bands = [...document.querySelectorAll('.parallax-band')];
+  const px = () => {
+    if (still) return;
+    const y = scrollY, vh = innerHeight;
+    if (hero && y < vh * 1.5) hero.style.transform = `translate3d(0,${y * 0.35}px,0)`;
+    bands.forEach(b => { const r = b.parentElement.getBoundingClientRect(); if (r.bottom > 0 && r.top < vh) b.style.transform = `translate3d(0,${(r.top + r.height / 2 - vh / 2) * -0.25}px,0)`; });
+  };
+  addEventListener('scroll', () => requestAnimationFrame(px), { passive:true }); px();
+  const top = document.getElementById('to-top');
+  addEventListener('scroll', () => top.classList.toggle('show', scrollY > 600), { passive:true });
+  top.addEventListener('click', () => scrollTo({ top:0, behavior:'smooth' }));
+  // Chatbot: keyword knowledge base built only from the client's own published content.
+  const KB = [{"k": ["join", "member", "membership", "community", "sign"], "a": "You can join our community of women entrepreneurs across Africa via <a href=\"https://lionessesofafrica.ning.com\">lionessesofafrica.ning.com</a>."}, {"k": ["event", "events", "challenge", "conference", "pitch", "startup", "night"], "a": "We run the Tech FoundHER Africa Challenge, the Start-Up Night Africa Series (4th edition in The Hague in 2026), the Lioness Lean In Series and our Annual Conference."}, {"k": ["partner", "partnership", "sponsor", "impact", "fund"], "a": "Our Impact Partner programme connects organisations with our community. Call (212) 634-4540 or use our contact form to talk about partnering."}, {"k": ["podcast", "radio", "listen", "audio"], "a": "Lioness Radio features founders' journeys, including the Business Funding Journeys series. Listen on <a href=\"https://soundcloud.com/lionesses-of-africa\">SoundCloud</a>."}, {"k": ["playbook", "guide", "learn", "knowledge", "resources", "newsletter"], "a": "Our knowledge hub has Playbooks, Lioness Radio, cover stories, startup stories and a free newsletter."}, {"k": ["nominate", "100", "nomination"], "a": "You can nominate a woman entrepreneur for the 100 Lionesses list. Get in touch through our contact form."}, {"k": ["who", "about", "founder", "melanie", "what"], "a": "Lionesses of Africa is a social enterprise championing women entrepreneurs across Africa, with a community of 1.8 million. It was founded and is led by Melanie Hawken."}, {"k": ["contact", "phone", "call", "address", "email", "where"], "a": "Call (212) 634-4540, visit 276 5th Avenue, New York, NY 10001, or use our <a href=\"https://www.lionessesofafrica.com/contact\">contact form</a>."}], FALLBACK = "Great question. Our team can help: call (212) 634-4540 or use our <a href=\"https://www.lionessesofafrica.com/contact\">contact form</a>.";
+  const win = document.getElementById('chatbot-window'), msgs = document.getElementById('chat-messages'), inp = document.getElementById('chat-input');
+  const toggle = open => { win.classList.toggle('open', open); document.body.classList.toggle('chat-open', open); document.getElementById('chatbot-label').style.display = open ? 'none' : ''; if (open) inp.focus(); };
+  document.getElementById('chatbot-btn').onclick = () => toggle(!win.classList.contains('open'));
+  document.getElementById('chatbot-label').onclick = () => toggle(true);
+  document.getElementById('chat-close').onclick = () => toggle(false);
+  const add = (who, text) => { const d = document.createElement('div'); d.className = 'chat-msg chat-' + who; if (who === 'user') d.textContent = text; else d.innerHTML = text; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; };
+  const answer = q => { const w = q.toLowerCase().split(/\W+/).filter(Boolean); let best = null, s = 0;
+    KB.forEach(k => { let n = 0; k.k.forEach(key => w.forEach(x => { if (x === key || (key.length > 3 && x.startsWith(key))) n += 2; })); if (n > s) { s = n; best = k; } });
+    return best ? best.a : FALLBACK; };
+  const send = q => { q = (q || inp.value).trim(); if (!q) return; add('user', q); inp.value = ''; setTimeout(() => add('bot', answer(q)), 500); };
+  document.getElementById('chat-send').onclick = () => send();
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
+  document.querySelectorAll('.chat-chip').forEach(b => b.onclick = () => send(b.dataset.q));
+}
+</script>
+</body>
+</html>
